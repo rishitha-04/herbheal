@@ -19,15 +19,17 @@ Herbheal is a Flutter-based mobile application that promotes holistic wellness u
 | Firebase        | Backend & database        |
 | Gemini API      | AI chatbot integration    |
 
-🚀 Getting Started:
-git clone https://github.com/rishitha-04/herbheal.git
-cd herbheal
-flutter pub get
-flutter run
-
 ***Don’t forget to add your google-services.json file under android/app/ and Gemini API key in the code.***
 
 📌 Future Scope
 -  Personalized skincare routines
 -  Community tips and Q&A forum
 -  Push notifications for reminders
+
+🚀 Getting Started
+
+```bash
+git clone https://github.com/rishitha-04/herbheal.git
+cd herbheal
+flutter pub get
+flutter run
