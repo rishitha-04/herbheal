@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "127794983586",
+    "project_id": "herbheal-dccdf",
+    "storage_bucket": "herbheal-dccdf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:127794983586:android:898e98fb3d690e5c19ddfb",
+        "android_client_info": {
+          "package_name": "com.example.herb_heal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtw8zByx6Qf9MTzoHqrF8iNkiMwNbGfIc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

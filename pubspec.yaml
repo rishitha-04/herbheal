@@ -1,0 +1,106 @@
+name: herb_heal
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: "^3.7.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  cupertino_icons: ^1.0.8
+  googleapis: ^11.0.0
+  http: ^0.13.6
+  flutter_dotenv: ^5.0.2
+  firebase_core: ^2.4.1
+  firebase_auth: ^4.2.3
+  provider: ^6.0.5
+  flutter_secure_storage: ^8.0.0
+  image_picker: ^0.8.7+4
+  image: ^4.0.17
+
+dependency_overrides:
+  firebase_auth_web: ^5.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/herb_heal.jpg
+    - assets/images/carrot_honey.jpg
+    - assets/images/amla_oil.jpg
+    - assets/images/coconut_curry_leaves.jpg
+    - assets/images/fenugreek_yogurt.jpg
+    - assets/images/lemon_aloe_vera.jpg
+    - assets/images/castor_almond_oil.jpg
+    - assets/images/oatmeal_scrub.jpg
+    - assets/images/green_tea_rinse.jpg
+    - assets/images/golden_milk.jpg
+    - assets/images/cinnamon_honey_water.jpg
+    - assets/images/hibiscus_yogurt.jpeg
+    - assets/images/balanceddiet.jpg
+    - assets/images/almond_oil_massage.jpg
+    - assets/images/sweet_potato_snack.jpg
+    - assets/images/superfood_salad.jpg
+    - assets/images/immunity.jpg
+    - assets/images/snacks.jpg
+    - assets/images/carrot_beet_detox.jpg
+    - assets/images/cucumber_mint_water.jpg
+    - assets/images/green_smoothie.jpg
+    - assets/images/amla_juice.jpg
+    - assets/images/antioxidant_fruit_bowl.jpg
+    - assets/images/papaya_salad.jpg
+    - assets/images/green_tea_bath.jpg
+    - assets/images/yogurt_turmeric_polish.jpg
+    - assets/images/onion_juice.jpg
+    - assets/images/banana_honey.jpg
+    - assets/images/egg_olive_oil.jpg
+    - assets/images/lemon_baking_soda.jpg
+    - assets/images/mint_cucumber_spray.jpg
+    - assets/images/rosewater_glycerin.jpg
+    - assets/images/orange_yogurt_pack.jpg
+    - assets/images/besan_turmeric_ubtan.jpg
+    - assets/images/coconut_sugar_scrub.jpg
+    - assets/images/avocado_olive.jpg
+    - assets/images/cucumber_aloe.jpg
+    - assets/images/green_tea_scrub.jpg
+    - assets/images/multani_mitti.jpg
+    - assets/images/orange_peel.jpg
+    - assets/images/skincare.jpeg
+    - assets/images/tomato_honey.jpg
+    - assets/images/turmeric_yogurt.jpg
+    - assets/images/haircare.jpeg
+    - assets/images/bodycare.jpeg
+    - assets/images/diet.jpeg
+    - assets/images/water.jpeg
+    - assets/images/expert.jpeg
+    - assets/images/strechmarks.jpg
+    - assets/images/dryskin.jpg
+    - assets/images/bodyodor.jpeg
+    - assets/images/dandruff.jpeg
+    - assets/images/hairfall.jpg
+    - assets/images/dryhair.jpg
+    - assets/images/acne.jpg
+    - assets/images/sun.jpg
+    - assets/images/facedryskin.jpeg
+    - assets/images/dermat.jpeg
+    - assets/images/nutritionist.jpeg
+    - assets/images/haircarespecialist.jpeg
+    - assets/images/icon.png
+    - assets/images/honey_lemon.jpg
+    - assets/images/coconut_oil.jpg
+    - assets/.env
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon.png"
