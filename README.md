@@ -1,16 +1,33 @@
-# herb_heal
+🌿 Herbheal – Natural Wellness App
 
-A new Flutter project.
+Herbheal is a Flutter-based mobile application that promotes holistic wellness using nature-powered remedies. It offers natural tips for haircare, skincare, bodycare, and diet using ingredients easily found at home, encouraging users to embrace sustainable and chemical-free self-care.
 
-## Getting Started
+✨ Features
 
-This project is a starting point for a Flutter application.
+- Natural tips & DIY remedies (hair, skin, body, diet)
+- Water intake tracker with hydration reminders
+- AI-powered Gemini chatbot for real-time wellness guidance
+- Firebase integration for authentication & data
+- User-friendly Flutter interface with smooth navigation
 
-A few resources to get you started if this is your first Flutter project:
+🛠️ Built With
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+| Tech            | Usage                     |
+|-----------------|---------------------------|
+| Flutter         | Front-end mobile UI       |
+| Android Studio  | Development IDE           |
+| Firebase        | Backend & database        |
+| Gemini API      | AI chatbot integration    |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🚀 Getting Started:
+git clone https://github.com/rishitha-04/herbheal.git
+cd herbheal
+flutter pub get
+flutter run
+
+***Don’t forget to add your google-services.json file under android/app/ and Gemini API key in the code.***
+
+📌 Future Scope
+-  Personalized skincare routines
+-  Community tips and Q&A forum
+-  Push notifications for reminders
